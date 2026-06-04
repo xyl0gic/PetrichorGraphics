@@ -1,0 +1,312 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{--dk:#111010;--dk2:#1A1818;--dk3:#242020;--bd:rgba(255,255,255,0.07);--rose:#C9A0A0;--rose-l:#E8CECE;--rose-m:#9C7070;--cream:#F5F0EB;--cream2:#EDE6DE;--cream3:#E0D6CC;--tc:#1A1818;--tm:#6B5F58;}
+.pg{font-family:'DM Sans',sans-serif;background:var(--dk);color:#E8E2DC;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 2rem;border-bottom:1px solid var(--bd);}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.1em;color:#E8E2DC;cursor:pointer;}
+.logo span{color:var(--rose);}
+.nl{display:flex;gap:1.5rem;list-style:none;}
+.nl a{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-m);text-decoration:none;cursor:pointer;transition:color .2s;}
+.nl a:hover{color:var(--rose-l);}
+.hero{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd);}
+.hl{padding:4rem 2rem 3.5rem;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--bd);}
+.kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-m);}
+.h1{font-family:'Bebas Neue',sans-serif;font-size:80px;line-height:.92;color:#E8E2DC;margin:2rem 0 2.5rem;}
+.h1 em{color:var(--rose);font-style:normal;}
+.hbtns{display:flex;gap:10px;}
+.br{background:var(--rose);color:#1A1010;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:.6rem 1.3rem;border:none;cursor:pointer;border-radius:2px;transition:background .2s;}
+.br:hover{background:var(--rose-l);}
+.bo{background:transparent;color:#E8E2DC;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:.6rem 1.3rem;border:1px solid var(--bd);cursor:pointer;border-radius:2px;transition:border-color .2s,color .2s;}
+.bo:hover{border-color:var(--rose-m);color:var(--rose-l);}
+.hr{background:var(--cream);display:flex;flex-direction:column;justify-content:space-between;padding:2.5rem 2rem;}
+.hquote{font-family:'DM Serif Display',serif;font-size:15px;font-style:italic;color:var(--tm);line-height:1.65;max-width:280px;}
+.sp{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;border:1px solid var(--cream3);border-radius:2px;cursor:pointer;transition:border-color .2s;margin-bottom:8px;}
+.sp:last-child{margin-bottom:0;}
+.sp:hover{border-color:#C9A0A0;background:var(--cream2);}
+.sp-n{font-size:12px;font-weight:500;color:var(--tc);}
+.sp-t{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-m);}
+.sp i{font-size:13px;color:#C9A0A0;}
+.hf{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cream3);}
+.mbar{overflow:hidden;background:var(--dk2);padding:.55rem 0;border-bottom:1px solid var(--bd);}
+.mi{display:flex;gap:2.5rem;white-space:nowrap;animation:mq 22s linear infinite;}
+@keyframes mq{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.mt{font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:.12em;color:var(--rose-m);}
+.md{color:var(--rose);}
+.sb{display:flex;align-items:center;gap:1rem;padding:.6rem 2rem;border-bottom:1px solid var(--bd);}
+.sl{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--rose);}
+.sline{flex:1;height:1px;background:var(--bd);}
+.sn{font-size:10px;color:var(--rose-m);}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);}
+.wc{border-right:1px solid var(--bd);border-bottom:1px solid var(--bd);cursor:pointer;transition:background .2s;overflow:hidden;}
+.wc:nth-child(3n){border-right:none;}
+.wc:hover{background:var(--dk2);}
+.wc:hover .wa{opacity:1;transform:translate(0,0);}
+.wt{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--bd);}
+.wt.t1{background:#1E1A1A;}.wt.t2{background:var(--cream);}.wt.t3{background:#1A1E1E;}
+.wt i{font-size:28px;color:var(--rose-m);}
+.wt.t2 i{color:#C9A0A0;}
+.wb{padding:1rem 1.25rem;}
+.wtg{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:.3rem;}
+.wti{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.04em;color:#E8E2DC;margin-bottom:.25rem;}
+.wd{font-size:12px;color:#6B6460;line-height:1.5;}
+.wa{font-size:14px;color:var(--rose);float:right;margin-top:-16px;opacity:0;transform:translate(-4px,4px);transition:all .2s;}
+.s2{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd);}
+.sdk{padding:3rem 2rem;border-right:1px solid var(--bd);display:flex;flex-direction:column;gap:1.25rem;}
+.sdk h2{font-family:'Bebas Neue',sans-serif;font-size:46px;line-height:1;color:#E8E2DC;}
+.sdk h2 em{color:var(--rose);font-style:normal;}
+.sdk p{font-size:13px;color:#6B6460;line-height:1.8;max-width:300px;}
+.scr{background:var(--cream);padding:3rem 2rem;display:flex;flex-direction:column;gap:1rem;}
+.scr h3{font-family:'DM Serif Display',serif;font-size:20px;font-style:italic;color:var(--tc);margin-bottom:.25rem;}
+.dr{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1rem;background:#fff;border:1px solid var(--cream3);border-radius:2px;cursor:pointer;transition:border-color .2s;}
+.dr:hover{border-color:#C9A0A0;}
+.dl{display:flex;align-items:center;gap:10px;}
+.dl i{font-size:16px;color:#C9A0A0;}
+.dt{font-size:13px;color:var(--tc);font-weight:500;}
+.ds{font-size:11px;color:var(--tm);margin-top:1px;}
+.db{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9A0A0;display:flex;align-items:center;gap:4px;}
+.wg2{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--bd);}
+.wc2{padding:2rem 1.5rem;border-right:1px solid var(--bd);display:flex;flex-direction:column;gap:.75rem;}
+.wc2:last-child{border-right:none;}
+.wi{font-size:24px;color:var(--rose-m);}
+.wn{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:.04em;color:#E8E2DC;}
+.wdesc{font-size:12px;color:#6B6460;line-height:1.6;}
+footer{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 2rem;border-top:1px solid var(--bd);}
+.fl{font-size:11px;color:#4A4444;}
+.fl span{color:var(--rose);}
+.fr{display:flex;gap:1.25rem;}
+.fr a{font-size:18px;color:#4A4444;text-decoration:none;transition:color .2s;}
+.fr a:hover{color:var(--rose);}
+.page{display:none;}
+.page.on{display:block;}
+.home.off{display:none;}
+.bk{display:inline-flex;align-items:center;gap:6px;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--rose-m);background:none;border:none;cursor:pointer;padding:1rem 2rem;transition:color .2s;}
+.bk:hover{color:var(--rose-l);}
+.vh{padding:3.5rem 2rem 3rem;border-bottom:1px solid var(--bd);}
+.vt{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:.75rem;}
+.vh h1{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:1;color:#E8E2DC;margin-bottom:1rem;}
+.vh p{font-size:14px;color:#6B6460;line-height:1.75;max-width:520px;}
+.ps{padding:2.5rem 2rem;}
+.ps h2{font-family:'Bebas Neue',sans-serif;font-size:34px;color:#E8E2DC;margin-bottom:.25rem;}
+.ps h2 em{color:var(--rose);font-style:normal;}
+.psub{font-size:12px;color:#6B6460;margin-bottom:1.5rem;}
+.pg2{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:2px;overflow:hidden;margin-bottom:2.5rem;}
+.pc{background:var(--dk2);padding:1.4rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;transition:background .2s;}
+.pc:hover{background:var(--dk3);}
+.pct{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-m);}
+.pcn{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.04em;color:#E8E2DC;}
+.pcp{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--rose);line-height:1;margin:2px 0;}
+.pcp span{font-size:13px;color:#6B6460;font-family:'DM Sans',sans-serif;font-weight:300;}
+.pcf{list-style:none;display:flex;flex-direction:column;gap:5px;margin-top:4px;}
+.pcf li{font-size:12px;color:#6B6460;display:flex;align-items:flex-start;gap:6px;line-height:1.4;}
+.pcf li i{font-size:13px;color:var(--rose-m);margin-top:1px;flex-shrink:0;}
+.pnote{font-size:12px;color:#4A4444;font-style:italic;border-top:1px solid var(--bd);padding-top:1rem;margin-top:-.5rem;}
+.proc{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--bd);}
+.prs{padding:1.75rem 1.25rem;border-right:1px solid var(--bd);display:flex;flex-direction:column;gap:.75rem;}
+.prs:last-child{border-right:none;}
+.prn{font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--rose);line-height:1;}
+.prt{font-size:13px;font-weight:500;color:#E8E2DC;}
+.prd{font-size:12px;color:#6B6460;line-height:1.6;}
+.faq{background:var(--cream);padding:2.5rem 2rem;}
+.faq h2{font-family:'DM Serif Display',serif;font-size:22px;font-style:italic;color:var(--tc);margin-bottom:1.5rem;}
+.fqi{border-bottom:1px solid var(--cream3);padding:1rem 0;}
+.fqi:last-child{border-bottom:none;}
+.fqq{font-size:13px;font-weight:500;color:var(--tc);margin-bottom:.4rem;}
+.fqa{font-size:13px;color:var(--tm);line-height:1.7;}
+.fcr{background:var(--cream);padding:2.5rem 2rem;}
+.fcr h3{font-family:'DM Serif Display',serif;font-size:20px;font-style:italic;color:var(--tc);margin-bottom:1.25rem;}
+</style>
+
+<div class="pg" id="r">
+<h2 class="sr-only">Petrichor Graphics — professional design studio website</h2>
+
+<nav>
+  <div class="logo" id="lg">petrichor<span>.</span></div>
+  <ul class="nl">
+    <li><a onclick="go('h')">Home</a></li>
+    <li><a onclick="go('w')">Work</a></li>
+    <li><a onclick="go('p')">Pricing</a></li>
+    <li><a onclick="go('pr')">Process</a></li>
+    <li><a onclick="go('f')">Freebies</a></li>
+    <li><a onclick="go('c')">Contact</a></li>
+  </ul>
+</nav>
+
+<div id="hm" class="home">
+  <div class="hero">
+    <div class="hl">
+      <div class="kicker">Graphic design · Web design · Branding</div>
+      <h1 class="h1">PETRI<em>CHOR</em><br>GRAPH<em>/</em>CS</h1>
+      <div class="hbtns">
+        <button class="br" onclick="go('w')">See the work</button>
+        <button class="bo" onclick="go('p')">View pricing</button>
+      </div>
+    </div>
+    <div class="hr">
+      <p class="hquote">"Thoughtful, professional design for musicians, churches, small businesses, and authors."</p>
+      <div>
+        <div class="sp" onclick="go('p')"><div><div class="sp-n">Graphic design</div><div class="sp-t">Starting at $10</div></div><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        <div class="sp" onclick="go('p')"><div><div class="sp-n">Website design</div><div class="sp-t">Starting at $50</div></div><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        <div class="sp" onclick="go('p')"><div><div class="sp-n">Branding</div><div class="sp-t">Starting at $30</div></div><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        <div class="sp" onclick="go('p')"><div><div class="sp-n">Church & musician packages</div><div class="sp-t">Starting at $35</div></div><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+      </div>
+      <div class="hf">Up to 3 rounds of revisions · Files delivered after final payment</div>
+    </div>
+  </div>
+
+  <div class="mbar"><div class="mi">
+    <span class="mt">PETRICHOR GRAPHICS</span><span class="md"> · </span><span class="mt">DESIGN</span><span class="md"> · </span><span class="mt">BRANDING</span><span class="md"> · </span><span class="mt">WEB</span><span class="md"> · </span><span class="mt">MUSICIANS</span><span class="md"> · </span><span class="mt">CHURCHES</span><span class="md"> · </span><span class="mt">AUTHORS</span><span class="md"> · </span><span class="mt">SMALL BUSINESSES</span><span class="md"> · </span>
+    <span class="mt">PETRICHOR GRAPHICS</span><span class="md"> · </span><span class="mt">DESIGN</span><span class="md"> · </span><span class="mt">BRANDING</span><span class="md"> · </span><span class="mt">WEB</span><span class="md"> · </span><span class="mt">MUSICIANS</span><span class="md"> · </span><span class="mt">CHURCHES</span><span class="md"> · </span><span class="mt">AUTHORS</span><span class="md"> · </span><span class="mt">SMALL BUSINESSES</span><span class="md"> · </span>
+  </div></div>
+
+  <div class="sb"><span class="sl">Who we serve</span><div class="sline"></div><span class="sn">01</span></div>
+  <div class="wg2">
+    <div class="wc2"><i class="ti ti-music wi" aria-hidden="true"></i><div class="wn">Musicians</div><div class="wdesc">Websites, concert posters, album artwork, social media, and branding.</div></div>
+    <div class="wc2"><i class="ti ti-building-church wi" aria-hidden="true"></i><div class="wn">Churches</div><div class="wdesc">Sermon series graphics, event promos, social content, and ministry resources.</div></div>
+    <div class="wc2"><i class="ti ti-briefcase wi" aria-hidden="true"></i><div class="wn">Small businesses</div><div class="wdesc">Branding, websites, marketing materials, and social media graphics.</div></div>
+    <div class="wc2"><i class="ti ti-book wi" aria-hidden="true"></i><div class="wn">Authors</div><div class="wdesc">Book covers, author websites, media kits, and promotional graphics.</div></div>
+  </div>
+
+  <div class="sb"><span class="sl">Selected work</span><div class="sline"></div><span class="sn">02</span></div>
+  <div class="wg">
+    <div class="wc" onclick="go('w')"><div class="wt t1"><i class="ti ti-layout" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Web design</div><div class="wti">Project title</div><div class="wd">Placeholder — your real work goes here.</div><i class="ti ti-arrow-up-right wa" aria-hidden="true"></i></div></div>
+    <div class="wc" onclick="go('w')"><div class="wt t2"><i class="ti ti-vector" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Graphic design</div><div class="wti">Project title</div><div class="wd">Placeholder — your real work goes here.</div><i class="ti ti-arrow-up-right wa" aria-hidden="true"></i></div></div>
+    <div class="wc" onclick="go('w')"><div class="wt t3"><i class="ti ti-brand-figma" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Branding</div><div class="wti">Project title</div><div class="wd">Placeholder — your real work goes here.</div><i class="ti ti-arrow-up-right wa" aria-hidden="true"></i></div></div>
+  </div>
+
+  <div class="s2">
+    <div class="sdk">
+      <h2>BUILT FROM<br><em>SCRATCH,</em><br>SHIPPED<br>WITH CARE.</h2>
+      <p>Placeholder — write a few lines about who you are, what drives your work, and why you care about design.</p>
+      <button class="br" style="width:fit-content" onclick="go('pr')">How it works</button>
+    </div>
+    <div class="scr">
+      <h3>Free things.</h3>
+      <div class="dr"><div class="dl"><i class="ti ti-file-text" aria-hidden="true"></i><div><div class="dt">Read the Bible in a year</div><div class="ds">365-day plan · PDF</div></div></div><div class="db"><i class="ti ti-download" aria-hidden="true"></i> Get it</div></div>
+      <div class="dr"><div class="dl"><i class="ti ti-file-text" aria-hidden="true"></i><div><div class="dt">Read the Bible in 6 months</div><div class="ds">180-day plan · PDF</div></div></div><div class="db"><i class="ti ti-download" aria-hidden="true"></i> Get it</div></div>
+      <div class="dr"><div class="dl"><i class="ti ti-file-text" aria-hidden="true"></i><div><div class="dt">Read the Bible twice in a year</div><div class="ds">Double-pace plan · PDF</div></div></div><div class="db"><i class="ti ti-download" aria-hidden="true"></i> Get it</div></div>
+      <button class="bo" style="width:fit-content;border-color:var(--cream3);color:var(--tm);margin-top:.25rem;" onclick="go('f')">See all freebies</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="fl">© 2026 <span>petrichor graphics</span></div>
+    <div class="fr">
+      <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram" aria-hidden="true"></i></a>
+      <a href="#" aria-label="Dribbble"><i class="ti ti-brand-dribbble" aria-hidden="true"></i></a>
+      <a href="#" aria-label="GitHub"><i class="ti ti-brand-github" aria-hidden="true"></i></a>
+      <a href="#" aria-label="Email"><i class="ti ti-mail" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+</div>
+
+<div id="pg-w" class="page">
+  <button class="bk" onclick="back()"><i class="ti ti-arrow-left" aria-hidden="true"></i> Back</button>
+  <div class="vh"><div class="vt">Portfolio</div><h1>THE WORK</h1><p>Web design, graphic design, branding — all your projects live here.</p></div>
+  <div class="wg" style="border-top:1px solid var(--bd)">
+    <div class="wc"><div class="wt t1"><i class="ti ti-layout" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Web design</div><div class="wti">Project 01</div><div class="wd">Add your description.</div></div></div>
+    <div class="wc"><div class="wt t2"><i class="ti ti-vector" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Graphic design</div><div class="wti">Project 02</div><div class="wd">Add your description.</div></div></div>
+    <div class="wc"><div class="wt t3"><i class="ti ti-palette" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Branding</div><div class="wti">Project 03</div><div class="wd">Add your description.</div></div></div>
+    <div class="wc"><div class="wt t1"><i class="ti ti-device-desktop" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Web design</div><div class="wti">Project 04</div><div class="wd">Add your description.</div></div></div>
+    <div class="wc"><div class="wt t2"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Graphic design</div><div class="wti">Project 05</div><div class="wd">Add your description.</div></div></div>
+    <div class="wc"><div class="wt t3"><i class="ti ti-code" aria-hidden="true"></i></div><div class="wb"><div class="wtg">Development</div><div class="wti">Project 06</div><div class="wd">Add your description.</div></div></div>
+  </div>
+</div>
+
+<div id="pg-p" class="page">
+  <button class="bk" onclick="back()"><i class="ti ti-arrow-left" aria-hidden="true"></i> Back</button>
+  <div class="vh"><div class="vt">Pricing</div><h1>WHAT IT COSTS</h1><p>All prices are starting rates. Final cost depends on project complexity. Deposit may be required — files delivered after final payment.</p></div>
+  <div class="ps">
+    <h2>GRAPHIC <em>DESIGN</em></h2><p class="psub">Social, print, events, and more.</p>
+    <div class="pg2">
+      <div class="pc"><div class="pct">Social</div><div class="pcn">Social media graphic</div><div class="pcp">$10 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Single custom graphic</li><li><i class="ti ti-check" aria-hidden="true"></i>One platform</li><li><i class="ti ti-check" aria-hidden="true"></i>High-res export</li></ul></div>
+      <div class="pc"><div class="pct">Print + digital</div><div class="pcn">Flyer or poster</div><div class="pcp">$20 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Custom design</li><li><i class="ti ti-check" aria-hidden="true"></i>Print-ready file</li><li><i class="ti ti-check" aria-hidden="true"></i>Digital version</li></ul></div>
+      <div class="pc"><div class="pct">Package</div><div class="pcn">Event promotion</div><div class="pcp">$35 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Event flyer/poster</li><li><i class="ti ti-check" aria-hidden="true"></i>Social media graphic</li><li><i class="ti ti-check" aria-hidden="true"></i>Story-sized graphic</li></ul></div>
+      <div class="pc"><div class="pct">Books</div><div class="pcn">Book cover design</div><div class="pcp">$40 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Front cover design</li><li><i class="ti ti-check" aria-hidden="true"></i>Custom typography</li><li><i class="ti ti-check" aria-hidden="true"></i>Print and digital</li></ul></div>
+    </div>
+    <h2>BRAND<em>ING</em></h2><p class="psub">Logos, identity, and brand kits.</p>
+    <div class="pg2">
+      <div class="pc"><div class="pct">Logo</div><div class="pcn">Basic logo package</div><div class="pcp">$30 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>2 logo concepts</li><li><i class="ti ti-check" aria-hidden="true"></i>Up to 3 revisions</li><li><i class="ti ti-check" aria-hidden="true"></i>PNG files</li></ul></div>
+      <div class="pc"><div class="pct">Full identity</div><div class="pcn">Brand starter package</div><div class="pcp">$75 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Logo design</li><li><i class="ti ti-check" aria-hidden="true"></i>Color palette</li><li><i class="ti ti-check" aria-hidden="true"></i>Typography recs</li><li><i class="ti ti-check" aria-hidden="true"></i>Brand sheet</li></ul></div>
+    </div>
+    <h2>WEBSITE <em>DESIGN</em></h2><p class="psub">Canva, Wix, and Squarespace.</p>
+    <div class="pg2">
+      <div class="pc"><div class="pct">Canva</div><div class="pcn">Canva website</div><div class="pcp">$50 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Up to 5 sections</li><li><i class="ti ti-check" aria-hidden="true"></i>Mobile optimized</li><li><i class="ti ti-check" aria-hidden="true"></i>Basic setup</li><li><i class="ti ti-check" aria-hidden="true"></i>Musicians, authors, ministries</li></ul></div>
+      <div class="pc"><div class="pct">Wix</div><div class="pcn">Wix website</div><div class="pcp">$125 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Up to 5 pages</li><li><i class="ti ti-check" aria-hidden="true"></i>Mobile optimized</li><li><i class="ti ti-check" aria-hidden="true"></i>Contact form setup</li><li><i class="ti ti-check" aria-hidden="true"></i>Businesses, churches</li></ul></div>
+      <div class="pc"><div class="pct">Squarespace</div><div class="pcn">Squarespace website</div><div class="pcp">$150 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Up to 5 pages</li><li><i class="ti ti-check" aria-hidden="true"></i>Mobile optimized</li><li><i class="ti ti-check" aria-hidden="true"></i>Basic SEO setup</li><li><i class="ti ti-check" aria-hidden="true"></i>Authors, musicians, portfolios</li></ul></div>
+    </div>
+    <h2>CHURCH <em>MEDIA</em></h2><p class="psub">Sermon series, events, and Sunday graphics.</p>
+    <div class="pg2">
+      <div class="pc"><div class="pct">Series</div><div class="pcn">Sermon series graphics</div><div class="pcp">$35 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Main graphic</li><li><i class="ti ti-check" aria-hidden="true"></i>Social media version</li><li><i class="ti ti-check" aria-hidden="true"></i>Presentation slide</li></ul></div>
+      <div class="pc"><div class="pct">Events</div><div class="pcn">Church event package</div><div class="pcp">$45 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Event flyer</li><li><i class="ti ti-check" aria-hidden="true"></i>Social media graphics</li><li><i class="ti ti-check" aria-hidden="true"></i>Presentation slide</li></ul></div>
+    </div>
+    <h2>MUSICIAN <em>PACKAGES</em></h2><p class="psub">Everything an artist needs to look the part.</p>
+    <div class="pg2">
+      <div class="pc"><div class="pct">Starter</div><div class="pcn">Artist starter package</div><div class="pcp">$50 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Artist logo</li><li><i class="ti ti-check" aria-hidden="true"></i>Social media graphic set</li><li><i class="ti ti-check" aria-hidden="true"></i>Promotional poster</li></ul></div>
+      <div class="pc"><div class="pct">Release</div><div class="pcn">Music release package</div><div class="pcp">$75 <span>starting at</span></div><ul class="pcf"><li><i class="ti ti-check" aria-hidden="true"></i>Cover artwork</li><li><i class="ti ti-check" aria-hidden="true"></i>Social media graphics</li><li><i class="ti ti-check" aria-hidden="true"></i>Story graphics</li><li><i class="ti ti-check" aria-hidden="true"></i>Promotional materials</li></ul></div>
+    </div>
+    <p class="pnote">Prices may vary with complexity. Rush orders may incur extra fees. Deposit may be required. Final files delivered after full payment.</p>
+  </div>
+</div>
+
+<div id="pg-pr" class="page">
+  <button class="bk" onclick="back()"><i class="ti ti-arrow-left" aria-hidden="true"></i> Back</button>
+  <div class="vh"><div class="vt">Process</div><h1>HOW IT WORKS</h1><p>Five steps from first conversation to final files. Clear, collaborative, no surprises.</p></div>
+  <div class="proc">
+    <div class="prs"><div class="prn">01</div><div class="prt">Discovery & vision</div><div class="prd">We discuss your goals, brand style, and project needs. You complete the client questionnaire and share references.</div></div>
+    <div class="prs"><div class="prn">02</div><div class="prt">Initial concept</div><div class="prd">First draft based on your brief — focused on layout, structure, and creative direction.</div></div>
+    <div class="prs"><div class="prn">03</div><div class="prt">Refinement</div><div class="prd">Your feedback incorporated. Up to 3 rounds of revisions included in every project.</div></div>
+    <div class="prs"><div class="prn">04</div><div class="prt">Final design</div><div class="prd">Last touches applied. You review and give final approval before anything ships.</div></div>
+    <div class="prs"><div class="prn">05</div><div class="prt">Delivery</div><div class="prd">Final payment received → files delivered in PNG, JPG, PDF, and any formats in your package.</div></div>
+  </div>
+  <div class="faq">
+    <h2>Common questions.</h2>
+    <div class="fqi"><div class="fqq">How long will my project take?</div><div class="fqa">Timelines vary by complexity, content availability, and revision requests. We'll give you an estimate at the start.</div></div>
+    <div class="fqi"><div class="fqq">Can I request changes after delivery?</div><div class="fqa">Yes — additional revisions after completion are available for an extra fee.</div></div>
+    <div class="fqi"><div class="fqq">What if I don't have branding yet?</div><div class="fqa">No problem. We can help create a visual direction that fits your goals from scratch.</div></div>
+    <div class="fqi"><div class="fqq">Will I own my design?</div><div class="fqa">Yes. Once final payment is received, you own the final approved design files.</div></div>
+    <div class="fqi"><div class="fqq">What platforms do you build websites on?</div><div class="fqa">Canva (simple sites, portfolios, event pages), Wix (businesses, churches), and Squarespace (authors, musicians, professional portfolios).</div></div>
+  </div>
+</div>
+
+<div id="pg-f" class="page">
+  <button class="bk" onclick="back()"><i class="ti ti-arrow-left" aria-hidden="true"></i> Back</button>
+  <div class="vh"><div class="vt">Freebies</div><h1>FREE STUFF</h1><p>Bible reading plans and whatever else — all free, no strings.</p></div>
+  <div class="fcr">
+    <h3>Bible reading plans.</h3>
+    <div class="dr" style="max-width:560px;margin-bottom:10px"><div class="dl"><i class="ti ti-file-text" aria-hidden="true"></i><div><div class="dt">Read the Bible in a year</div><div class="ds">365-day reading plan · PDF · Free</div></div></div><div class="db"><i class="ti ti-download" aria-hidden="true"></i> Download</div></div>
+    <div class="dr" style="max-width:560px;margin-bottom:10px"><div class="dl"><i class="ti ti-file-text" aria-hidden="true"></i><div><div class="dt">Read the Bible in 6 months</div><div class="ds">180-day reading plan · PDF · Free</div></div></div><div class="db"><i class="ti ti-download" aria-hidden="true"></i> Download</div></div>
+    <div class="dr" style="max-width:560px;margin-bottom:10px"><div class="dl"><i class="ti ti-file-text" aria-hidden="true"></i><div><div class="dt">Read the Bible twice in a year</div><div class="ds">Double-pace plan · PDF · Free</div></div></div><div class="db"><i class="ti ti-download" aria-hidden="true"></i> Download</div></div>
+    <div style="margin-top:1.75rem;padding-top:1.75rem;border-top:1px solid var(--cream3)"><h3 style="margin-bottom:1rem;">More coming soon.</h3><div style="padding:2rem;border:1px dashed var(--cream3);border-radius:2px;text-align:center;font-size:13px;color:var(--tm);font-style:italic;">Design resources, templates, and more on the way.</div></div>
+  </div>
+</div>
+
+<div id="pg-c" class="page">
+  <button class="bk" onclick="back()"><i class="ti ti-arrow-left" aria-hidden="true"></i> Back</button>
+  <div class="vh"><div class="vt">Contact</div><h1>LET'S WORK</h1><p>Ready to start a project? Reach out below. Response time is typically 1–3 business days.</p></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--bd)">
+    <div style="padding:3rem 2rem;border-right:1px solid var(--bd);display:flex;flex-direction:column;gap:1.25rem">
+      <div><div style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-m);margin-bottom:.4rem">Email</div><div style="font-size:14px;color:#E8E2DC">your@email.com</div></div>
+      <div><div style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-m);margin-bottom:.4rem">Response time</div><div style="font-size:14px;color:#E8E2DC">1–3 business days</div></div>
+      <div><div style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-m);margin-bottom:.4rem">Communication</div><div style="font-size:14px;color:#E8E2DC">Email + approved messaging platforms</div></div>
+      <div style="padding:1.25rem;background:var(--dk2);border:1px solid var(--bd);border-radius:2px"><div style="font-size:12px;color:#6B6460;line-height:1.7">A deposit may be required before work begins. Payments are non-refundable once work has started. Final files delivered upon receipt of final payment.</div></div>
+    </div>
+    <div style="padding:3rem 2rem;display:flex;flex-direction:column;gap:1rem">
+      <div style="display:flex;flex-direction:column;gap:4px"><label style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-m)">Name</label><input type="text" placeholder="Your name" style="background:var(--dk2);border:1px solid var(--bd);color:#E8E2DC;padding:.7rem 1rem;border-radius:2px;font-size:13px;font-family:'DM Sans',sans-serif;outline:none"></div>
+      <div style="display:flex;flex-direction:column;gap:4px"><label style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-m)">Email</label><input type="email" placeholder="your@email.com" style="background:var(--dk2);border:1px solid var(--bd);color:#E8E2DC;padding:.7rem 1rem;border-radius:2px;font-size:13px;font-family:'DM Sans',sans-serif;outline:none"></div>
+      <div style="display:flex;flex-direction:column;gap:4px"><label style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-m)">Service needed</label><select style="background:var(--dk2);border:1px solid var(--bd);color:#E8E2DC;padding:.7rem 1rem;border-radius:2px;font-size:13px;font-family:'DM Sans',sans-serif;outline:none"><option value="">Select a service...</option><option>Graphic design</option><option>Website design</option><option>Branding</option><option>Church media</option><option>Musician package</option><option>Other</option></select></div>
+      <div style="display:flex;flex-direction:column;gap:4px"><label style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-m)">Message</label><textarea rows="4" placeholder="Tell me about your project..." style="background:var(--dk2);border:1px solid var(--bd);color:#E8E2DC;padding:.7rem 1rem;border-radius:2px;font-size:13px;font-family:'DM Sans',sans-serif;resize:vertical;outline:none"></textarea></div>
+      <button class="br" style="margin-top:.25rem">Send message <i class="ti ti-send" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</div>
+
+</div>
+<script>
+const map={h:'hm',w:'pg-w',p:'pg-p',pr:'pg-pr',f:'pg-f',c:'pg-c'};
+function go(id){document.getElementById('hm').classList.toggle('off',id!=='h');document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));if(id!=='h')document.getElementById(map[id]).classList.add('on');}
+function back(){go('h');}
+document.getElementById('lg').addEventListener('click',()=>go('h'));
+</style>
